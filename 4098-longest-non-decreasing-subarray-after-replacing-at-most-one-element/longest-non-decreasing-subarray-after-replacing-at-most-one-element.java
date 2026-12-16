@@ -1,6 +1,8 @@
 class Solution {
     public int longestSubarray(int[] nums) {
         int n = nums.length;
+
+        if(n <= 1)return n;
         
         int[] left = new int[n];
         int[] right = new int[n];
